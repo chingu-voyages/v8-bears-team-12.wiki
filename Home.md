@@ -43,7 +43,7 @@ Create an issue with a title explaining what the goal of the feature is, `Preven
 
 ## Releases
 
-When we prepare a release, we merge all the needed feature branches into `master`, then create a new release branch off `master`. The release branch marks the "feature freeze". We test code in this branch (see [Testing](Testing)) and commit bugfixes to a branch off of the release branch (that has an issue and MR). Once all tests are ok, we merge the feature branch into `production`, which is then deployed. At this point, all bugfixes in there are also merged back in `master`, so we can abandon this branch (but don't delete it, so we can keep a history of deployments).
+When we prepare a release, we merge all the needed feature branches into `master`, then create a new release branch off `master`. The release branch marks the "feature freeze". We test code in this branch (see [Testing](Testing)) and commit bugfixes to a branch off of the release branch (that has an issue and PR). Once all tests are ok, we merge the feature branch into `production`, which is then deployed. At this point, all bugfixes in there are also merged back in `master`, so we can abandon this branch (but don't delete it, so we can keep a history of deployments).
 
 When merging into `production` use `--no-ff` to prevent fast forwards.
 
@@ -99,7 +99,7 @@ When you push your feature branch, if `git` complains, you probably need to use 
 
 > If somebody else has been committing/pushing to the same branch as you, this workflow will break things if you're not careful.
 
-If the reviewer is happy with your code, the MR gets approved, and your work is merged into `master`. If you checked the `remove source branch` when you created the MR, your feature branch is deleted. For consistency, we use `--no-ff` when merging feature branches into `master`. 
+If the reviewer is happy with your code, the PR gets approved, and your work is merged into `master`. If you checked the `remove source branch` when you created the PR, your feature branch is deleted. For consistency, we use `--no-ff` when merging feature branches into `master`. 
 
 Now you can look at the next issue :)
 
