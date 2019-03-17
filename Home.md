@@ -56,7 +56,7 @@ If a bug is found in production (and requires urgent fix), we commit the fix to 
 
 ## Feature branch workflow
 
-Let's assume a gitlab issue is assigned to you, #123. You grab the latest changes to `master`:
+Let's assume a Github issue is assigned to you, #123. You grab the latest changes to `master`:
 ```
 git checkout master
 git pull
@@ -80,7 +80,7 @@ Write some comments for the reviewer (if needed), and assign it to whoever shoul
 Check `Remove source branch when merge request is accepted.` to help keep the repository clean, and then `submit`.
 
 From here, the reviewer gets notified of your OR, will write a few comments about the code. Let's assume something needs improving.
-You go back to your branch, fix the change, commit, **rebase** and push again. Notify the reviewer, either by commenting on the PR, or outside gitlab.
+You go back to your branch, fix the change, commit, **rebase** and push again. Notify the reviewer, either by commenting on the PR, or outside Github.
 
 **Note:** when you modify your branch after the first `push`, you will need to update your copy of `master`:
 ```
@@ -108,7 +108,7 @@ Now you can look at the next issue :)
 Atomic commits should be the rule:
 - Keep your commits small (to a reasonable extent). If a commit covers 2 different functionalities, it can probably be split in 2 smaller commits. If a few lines are changed for a related reason, they can be committed together.
 - Use a short 80 characters commit message. Use imperative style: "Remove logo from login screen" instead of "Removed/removes...". If you need more space to express yourself, skip a line, and add more details below. If you expect people to read what you're writing in there later, it's probably best to move that text to comments in the code.
-- Please start the commit message with "#123 remove logo from login screen" where 123 is the issue number. When you push your commits, gitlab will link them to the issue. It helps in documenting design decisions, etc...
+- Please start the commit message with "#123 remove logo from login screen" where 123 is the issue number. When you push your commits, Github will link them to the issue. It helps in documenting design decisions, etc...
 
 # Linting / Unit tests
 
