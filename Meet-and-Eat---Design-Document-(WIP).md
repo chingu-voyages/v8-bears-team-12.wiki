@@ -1,5 +1,3 @@
-# Meet and Eat - Design Document
-
 ## Overview
 
 **Project Name**: Meet & Eat (may change later)
